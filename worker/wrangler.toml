@@ -1,0 +1,17 @@
+name = "ziphopgo-temp-email"
+main = "src/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+keep_vars = true
+workers_dev = true
+
+[vars]
+PREFIX = ""
+DOMAINS = ["ziphopgo.cv"]
+DEFAULT_DOMAINS = ["ziphopgo.cv"]
+FORWARD_ADDRESS_LIST = ["edisonhtc@gmail.com"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ziphopgo-temp-email"
+database_id = "dc749360-07fb-4fe5-a1d6-365aa4f2298f"
